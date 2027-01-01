@@ -10,7 +10,7 @@
 - 작품 영상: MP4 파일을 assets에 추가한 뒤 video: "assets/marine.mp4" 형태로 수정합니다. 외부 영상 링크를 쓰려면 video는 비우고 videoLink에 주소를 적습니다. 둘 다 비우면 영상 영역이 사라집니다. 자동 재생은 하지 않습니다.
 - 작품 추가: works 안의 작품 객체 하나를 복사해 쉼표로 구분해 붙여 넣고, id를 다른 작품과 겹치지 않는 영문 소문자·하이픈 조합으로 지정합니다. 작품 목록과 소개, 작품 전환 링크에 자동 반영됩니다. 예: #work/marine-layer. 목록에 표시되는 순서는 배열 순서와 같습니다.
 - process는 제작 단계 목록입니다. 각 단계의 title, text, photos를 수정합니다. 사진이 없으면 photos: []로 둡니다.
-- PDF 저장: pdf가 비어 있으면 브라우저 인쇄 창이 열립니다. A4, PDF로 저장, 머리글과 바닥글 끔을 권장합니다. 인쇄용 첫 페이지에는 앞의 두 작품을, 이후에는 작품별 기록을 넣습니다. 긴 글이나 사진이 많으면 페이지가 늘어날 수 있습니다. 별도의 완성 PDF는 assets에 넣고 pdf: "assets/portfolio.pdf"로 연결하세요.
+- PDF 버튼은 assets/Jisun-Lee-Portfolio.pdf를 다운로드합니다. 같은 이름으로 파일을 교체하거나 portfolio.js의 pdf 경로와 index.html의 다운로드 링크를 함께 수정하세요. 사이트 문구를 바꿔도 PDF 내용은 자동으로 변경되지 않습니다.
 - 폰트는 fonts 폴더에 있습니다. 글꼴·색상·여백은 style.css의 :root와 @media print에서 조정합니다.
 
 ## GitHub Pages

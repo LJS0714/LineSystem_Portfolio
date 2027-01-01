@@ -24,33 +24,9 @@ window.portfolio = {
     [
       "워크숍",
       "영공 2026 예술기술융합 창작·교육 워크숍 참여 작가 선정"
-    ],
-    [
-      "전시",
-      "2024 디지털아트페스티벌 〈멍게의 꿈〉"
-    ],
-    [
-      "제작 경험",
-      "센서 배선 및 납땜 참여, 고정 방식 테스트, 설치 및 운영"
-    ],
-    [
-      "보드",
-      "Arduino UNO, ESP32-C3 SuperMini"
-    ],
-    [
-      "센서",
-      "MPR121 정전식 터치 센서, 자이로 센서"
-    ],
-    [
-      "인터랙션",
-      "Arduino 프로그래밍, Max/MSP 사운드 연동"
-    ],
-    [
-      "사운드",
-      "SPAT Revolution, REAPER, 8채널 공간음향 설계"
     ]
   ],
-  "pdf": "",
+  "pdf": "assets/Jisun-Lee-Portfolio.pdf",
   "works": [
     {
       "id": "marine-layer",

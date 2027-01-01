@@ -36,13 +36,7 @@
       '<nav class="pager" aria-label="다른 작품"><a href="#works">작품 목록</a>'+(next!==w?link(next):'')+'</nav></article>';
   }
   $("name").textContent = data.name;
-  if(data.pdf) $("pdf").setAttribute("aria-label","PDF 다운로드");
-  $("pdf").onclick = () => {
-    if(data.pdf){
-      const a = document.createElement("a");
-      a.href = data.pdf; a.download = ""; a.click();
-    } else window.print();
-  };
+  if(data.pdf) $("pdf").href = data.pdf;
   function render() {
     if(modal.open) modal.close();
     const hash = location.hash;
