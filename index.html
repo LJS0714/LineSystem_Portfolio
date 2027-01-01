@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="이지선의 설치 작업 포트폴리오. Marine Layer와 Plantkenstein의 제작 과정과 전시 기록.">
+  <title>이지선 · 설치 작업 포트폴리오</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./portfolio.js"></script>
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <a class="name" id="name" href="#works">이지선</a>
+    <nav aria-label="주 메뉴" lang="en">
+      <a href="#works" id="works">Projects</a>
+      <a href="#about" id="about">Statement</a>
+      <a href="#cv" id="cv">CV</a>
+    </nav>
+    <button id="pdf" type="button" aria-label="PDF 저장">PDF</button>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <dialog aria-label="사진 확대 보기" id="lightbox">
+    <button type="button" class="close" aria-label="닫기" autofocus>×</button>
+    <img alt="">
+    <div class="controls">
+      <button class="prev" type="button">이전</button>
+      <p></p>
+      <button class="next" type="button">다음</button>
+    </div>
+  </dialog>
+  <div id="print"></div>
+  <noscript>작품을 보려면 브라우저에서 JavaScript를 허용해 주세요.</noscript>
+</body>
+</html>
