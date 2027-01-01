@@ -14,7 +14,7 @@
   const home = () => '<h1 class="sr-only">작품 목록</h1><div class="projects">'+data.works.map(w=>
     '<a class="project" href="'+route(w)+'"><div class="cover">'+img(w.cover,true)+'</div><h2 lang="en">'+esc(w.title)+'</h2></a>').join("")+'</div>';
   const profile = () => '<section class="profile"><h1 lang="en">Statement</h1><div><p>'+esc(data.intro)+'</p><p>'+esc(data.about)+'</p>'+contact+'</div></section>';
-  const cv = () => '<section class="profile"><h1 lang="en">CV</h1><div>'+facts(data.resume || [])+
+  const cv = () => '<section class="profile bio"><div><h1 lang="en">CV</h1><img class="portrait" src="assets/jisun.png" alt="Marine Layer 전시 안내문 옆의 이지선" width="1152" height="1344"></div><div>'+facts(data.resume || [])+
     data.works.map(w=>'<div class="cvrow"><span>'+esc(w.year)+'</span><div>'+link(w)+'<p>'+esc(w.role)+'</p></div></div>').join("")+contact+'</div></section>';
   const figure = (p, lead = false) => p.clip ? '<figure><video controls playsinline preload="none" poster="'+esc(p.src)+'" src="'+esc(p.clip)+'" aria-label="'+esc(p.alt)+'"></video>'+caption(p)+'</figure>' : '<figure><button type="button" class="enlarge" aria-label="'+esc((p.caption || p.alt)+' 확대')+'">'+img(p,lead)+'</button>'+caption(p)+'</figure>';
   function movie(w){

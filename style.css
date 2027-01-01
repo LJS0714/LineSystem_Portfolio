@@ -132,3 +132,6 @@ body:has(dialog[open]){overflow:hidden}
  .paper-photos img{height:35mm}
  .paper-step{margin-top:7mm}
 }
+
+.bio .portrait{width:min(100%,44svh,480px);height:auto;margin-top:1.25rem}
+@media(max-width:720px){.bio .portrait{width:min(100%,340px);margin-top:1rem}}
